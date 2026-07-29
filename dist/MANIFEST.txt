@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+{
+  "manifestVersion": "2.0.0",
+  "signatureType": "private",
+  "signedByOrg": "punytrout233",
+  "signedByOrgName": "punytrout233",
+  "rootUrls": [
+    "https://punytrout233.grafana.net/"
+  ],
+  "plugin": "greennode-vmonitor-datasource",
+  "version": "1.0.0",
+  "time": 1785310156682,
+  "keyId": "7e4d0c6a708866e7",
+  "files": {
+    "go_plugin_build_manifest": "2b6525bbd045d5b3f6bf70638f454d360ecd1d9a90b8c90bf070f76f19b8aef1",
+    "gpx_green_node_v_monitor_linux_arm64": "839081c0eaff5d621972163d1e478d2a2ddc0be201c1b7f6a10ecdcee6e478a8",
+    "LICENSE": "c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851",
+    "CHANGELOG.md": "78dcaccbe236342ecb63510d6a0dcd0b1a3d164090f1fe949091277722d387a7",
+    "gpx_green_node_v_monitor_windows_amd64.exe": "c324849aa83c43ea7b1789606390a37acb5c677849934b0492a299b8fe286589",
+    "module.js.map": "ab539d2c03ec90bff1043739db287aa317ddeb7b8650964b5e79343f56b41954",
+    "gpx_green_node_v_monitor_darwin_arm64": "78f0fa13235fcf7dadd3c54f346e2e681d8964eff01aeefff5b90bc39db51588",
+    "plugin.json": "c9afdf902f1d4d584785fe4d75b29ddb310d079bc7b4e2d060f6e8dd4ced8992",
+    "README.md": "6fdd6fe6f302ee60a244c5f8c4352900f0fae03eee403fb18dc35ccf170f7423",
+    "img/logo.svg": "8445a09b0cb9b1b97b54d22090b3a242adf1650c455ed0aca5d0d027cd4147f8",
+    "gpx_green_node_v_monitor_linux_amd64": "8ac478a40b55343c724cc6fb91b75ed9035d3c176385d5e66a226d35eaa6ea75",
+    "module.js": "b4b1a69e56be00eb2609f01d5dffd473294d0712f30c5f4f5f0272a4a25d9a10",
+    "dashboards/vstorage.json": "ea98eb49c436289c69f3e80735b731c94cc7975abf018174f922506059f7e998",
+    "dashboards/host.json": "a2fc151f5f5f57d8fa453119faebd684a1643acdf0c15985f6b607220f2f80a5",
+    "dashboards/vdb.json": "d2a8b712abb9fedcd2774a1022fa720ca34e60480b2a9713ab2597c9e6868c32",
+    "dashboards/vlb.json": "7900fb6412dbcb9520251deebb673fbcbad88434f12f00c6fdc0a64abf310e11",
+    "dashboards/vdb-kafka.json": "16c34b74202b5a8e4f8dd752b9f63e10984691ee391be7b67812099dca6898fb",
+    "dashboards/vserver.json": "24170c6c6dc91a484d87b392323bb87722ca2147ac7d1a50f43c5e48cc81fd02",
+    "dashboards/vstorage-bucket.json": "906be8e1ea6cb172ecd467389d32e38d0300c630dbd6edeff51d8aa907ed91c6",
+    "dashboards/vbackup.json": "d63a0e1fc2551dc77cfd2ee868092ba07edcae8f4a97700041e4507676d0cd69",
+    "gpx_green_node_v_monitor_linux_arm": "f03049a3c211d796e9ef36ba051db530fa574cc3fcf1191a44f33f83439469bc",
+    "gpx_green_node_v_monitor_darwin_amd64": "56b74e84ee890e72b012927b7403b1899181dd209242dbc2d394b3da71a42d7d"
+  }
+}
+-----BEGIN PGP SIGNATURE-----
+
+wsA+BAETCgBtBYJqaavMCRB+TQxqcIhm50UUAAAAAAAcACBzYWx0QG5vdGF0
+aW9ucy5vcGVucGdwanMub3JndFPv7yq6OdI5lT27+conBizU36fkr0ujksJL
+6aJFNnIWIQTzOyW2kQdOhGNlcPN+TQxqcIhm5wAAX3gCCQFmzDwSVcNKg1rE
+9J24KCJKsL1zDyMbf50r20Yr2t1tA80KTQOZWsyUbJ1lu24MR/XbbqB5P9yj
+zzyrQSd4bFDyUAIFFD6XxkzdsOPMIt756RqlKuECSLQmRDWaIBnlm0siRybn
+M8wW95A+9q7WfFeLTBbEtItZTwMFDitOPBok5+hcD94=
+=nkP1
+-----END PGP SIGNATURE-----
